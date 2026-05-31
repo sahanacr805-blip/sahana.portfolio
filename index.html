@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahana | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Sahana<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active" data-link="home">Home</a></li>
+            <li><a href="#about" data-link="about">About</a></li>
+            <li><a href="#projects" data-link="projects">Projects</a></li>
+            <li><a href="#education" data-link="education">Education</a></li>
+            <li><a href="#certifications" data-link="certifications">Certifications</a></li>
+            <li><a href="#contact" data-link="contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="page-section active">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="greeting">Hello, I'm</h2>
+                    <h1 class="name">Sahana</h1>
+                    <h3 class="title">Professional <span class="typing-text">Developer</span></h3>
+                    <p class="description">I build exceptional digital experiences with a focus on modern design, performance, and user engagement.</p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary" onclick="navigateTo('projects')">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary" onclick="navigateTo('contact')">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="image-wrapper">
+                        <!-- We will use one of the images from the directory -->
+                        <img src="WhatsApp Image 2026-05-12 at 11.37.28 AM.jpeg" alt="Sahana Profile" class="profile-img" onerror="this.src='https://via.placeholder.com/400x500?text=Profile+Photo'">
+                    </div>
+                    <div class="floating-badge badge-1"><i class="fa-solid fa-code"></i></div>
+                    <div class="floating-badge badge-2"><i class="fa-solid fa-laptop-code"></i></div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Scroll Down</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="page-section">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who am I?</h3>
+                    <p>I am a passionate and dedicated professional with a strong focus on creating high-quality, impactful solutions. My journey has been driven by continuous learning and a desire to solve complex problems through innovative approaches.</p>
+                    <p>I thrive in environments that challenge me to grow and allow me to contribute meaningfully to team success. I am always looking forward to the next challenge and the opportunity to expand my skillset.</p>
+                    
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <span class="label">Email:</span>
+                            <span class="value">contact@sahana.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Location:</span>
+                            <span class="value">Available Worldwide</span>
+                        </div>
+                    </div>
+
+                    <div class="action-btns">
+                        <!-- We will link to the resume here -->
+                        <a href="WhatsApp Image 2026-05-12 at 11.37.29 AM.jpeg" target="_blank" class="btn btn-primary"><i class="fa-solid fa-eye"></i> View Resume</a>
+                        <a href="WhatsApp Image 2026-05-12 at 11.37.29 AM.jpeg" download="Sahana_Resume" class="btn btn-secondary"><i class="fa-solid fa-download"></i> Download</a>
+                    </div>
+                </div>
+                <div class="skills-container">
+                    <h3>My Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Web Development</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Team Collaboration</span>
+                        <span class="skill-tag">Project Management</span>
+                        <span class="skill-tag">Communication</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="page-section">
+            <h2 class="section-title">My <span>Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder">Project Alpha</div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fa-solid fa-link"></i></a>
+                            <a href="#" class="project-link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-featured online store with payment integration, user authentication, and a responsive design.</p>
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder">Project Beta</div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fa-solid fa-link"></i></a>
+                            <a href="#" class="project-link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Management Dashboard</h3>
+                        <p>An interactive dashboard for team productivity, featuring drag-and-drop interfaces and real-time updates.</p>
+                        <div class="tech-stack">
+                            <span>Vue.js</span>
+                            <span>Firebase</span>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder">Project Gamma</div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fa-solid fa-link"></i></a>
+                            <a href="#" class="project-link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Portfolio Website</h3>
+                        <p>A personalized, multi-page portfolio designed with smooth animations and a premium aesthetic.</p>
+                        <div class="tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="page-section">
+            <h2 class="section-title">My <span>Education</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2020 - 2024</span>
+                        <h3>Bachelor of Technology</h3>
+                        <h4>University Name</h4>
+                        <p>Graduated with honors. Specialized in software engineering with a focus on web technologies and system architecture.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2018 - 2020</span>
+                        <h3>Higher Secondary Education</h3>
+                        <h4>High School Name</h4>
+                        <p>Completed higher secondary education with a focus on Mathematics and Computer Science.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="page-section">
+            <h2 class="section-title">My <span>Certifications</span></h2>
+            <p class="section-subtitle">Credentials and continuous learning achievements.</p>
+            <div class="certifications-grid">
+                <!-- Certifications will be added here -->
+                <div class="cert-placeholder">
+                    <i class="fa-solid fa-award"></i>
+                    <h3>Certifications Coming Soon</h3>
+                    <p>I will be updating this section with my professional certificates shortly.</p>
+                    <button class="btn btn-primary" onclick="alert('Certificates will be uploaded soon!')">View Certificates</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="page-section">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's talk about everything!</h3>
+                    <p>Feel free to reach out for collaborations, opportunities, or just a friendly chat.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:contact@sahana.com">contact@sahana.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <span>City, Country</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        Send Message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
